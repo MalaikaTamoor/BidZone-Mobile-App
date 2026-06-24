@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".customer.ViewProductActivity">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="406dp"
+        android:layout_height="60dp"
+        android:background="@color/lavender"
+        android:padding="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@drawable/circles"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Title Text -->
+            <TextView
+                android:layout_width="144dp"
+                android:layout_height="41dp"
+                android:layout_marginLeft="110dp"
+                android:gravity="center_vertical"
+                android:text="My Products"
+                android:textColor="@color/pink"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Product Status Text -->
+    <TextView
+        android:id="@+id/Products_Status"
+        android:layout_width="310dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="9dp"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Checkout your product status"
+        android:textColor="@color/pink"
+        android:textSize="20sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/userCardView"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/edittext"
+        android:elevation="4dp"
+        app:cardCornerRadius="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Products_Status">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:background="@drawable/edittext"
+            android:layout_height="match_parent">
+            <!-- Spinner below Product Status -->
+            <Spinner
+                android:id="@+id/spinner"
+                android:layout_width="263dp"
+                android:layout_height="38dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="30dp"
+                android:paddingBottom="10dp"
+                android:layout_marginTop="8dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/Products_Status" />
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+    <!-- RecyclerView with adjustable height -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view_products_items"
+        android:layout_width="336dp"
+        android:layout_height="0dp"
+        android:layout_margin="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/userCardView"
+        app:layout_constraintBottom_toTopOf="@id/btn_add_product"
+        tools:listitem="@layout/item_product_menu" />
+
+    <!-- Button below RecyclerView -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_add_product"
+        android:layout_width="61dp"
+        android:layout_height="61dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/add0"
+        android:elevation="0dp"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        app:backgroundTint="@null"
+        app:cornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

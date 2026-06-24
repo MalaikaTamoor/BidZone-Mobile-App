@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224453731207",
+    "project_id": "bidzone-34949",
+    "storage_bucket": "bidzone-34949.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224453731207:android:685d5197e1a3f0f56c2922",
+        "android_client_info": {
+          "package_name": "com.example.bidzoneapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh77sbVf17bT36FSm4RRiziNtG06Z3jI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

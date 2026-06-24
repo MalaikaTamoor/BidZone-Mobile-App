@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".admin.AdminHomePageActivity">
+
+    <!-- Top Background View -->
+
+    <!-- Circle Design Background -->
+    <View
+        android:id="@+id/topBackground"
+        android:layout_width="366dp"
+        android:layout_height="194dp"
+        android:background="@drawable/top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.488"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/circleBackground"
+        android:layout_width="377dp"
+        android:layout_height="164dp"
+        android:background="@drawable/circles"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Admin Logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="186dp"
+        android:layout_height="84dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="48dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/newapplogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/textadminwelcome"
+        android:layout_width="310dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="Welcome to Admin Dashboard"
+        android:textColor="@color/pink"
+        android:textSize="20sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoImage" />
+
+    <!-- Logout Button -->
+
+    <!-- Manage User Card -->
+    <ImageView
+        android:id="@+id/logoutAdmin"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:src="@drawable/adminlogout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/manageUserCard"
+        android:layout_width="0dp"
+        android:layout_height="175dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="30dp"
+        android:background="@color/lavender"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp"
+        app:layout_constraintTop_toBottomOf="@id/topBackground"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/manageProductCard"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintVertical_bias="0"
+        >
+
+        <RelativeLayout
+            android:id="@+id/manage_user"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/lavender">
+
+            <ImageView
+                android:id="@+id/manageUserImage"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="31dp"
+                android:layout_marginEnd="58dp"
+                android:src="@drawable/manageuser" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/manageUserImage"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Manage User"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Manage Product Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/manageProductCard"
+        android:layout_width="0dp"
+        android:layout_height="175dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@color/lavender"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp"
+        app:layout_constraintTop_toBottomOf="@id/topBackground"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/manageUserCard"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintVertical_bias="0">
+
+        <RelativeLayout
+            android:id="@+id/manage_product"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/lavender">
+
+            <ImageView
+                android:id="@+id/manageProductImage"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginTop="31dp"
+                android:layout_marginEnd="58dp"
+                android:layout_centerHorizontal="true"
+
+                android:src="@drawable/productmanager" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/manageProductImage"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Manage Product"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Manage Complaints Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/manageComplaintsCard"
+        android:layout_width="0dp"
+        android:layout_height="175dp"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp"
+        app:layout_constraintTop_toBottomOf="@id/manageUserCard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/manageNotificationsCard"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintVertical_bias="0">
+
+        <RelativeLayout
+            android:id="@+id/manage_complaints"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/lavender">
+
+            <ImageView
+                android:id="@+id/manageComplaintsImage"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginTop="31dp"
+                android:layout_marginEnd="58dp"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/managecomplaints" />
+
+            <TextView
+                android:id="@+id/manageComplaintsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/manageComplaintsImage"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Manage Complaints"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Manage Notifications Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/manageNotificationsCard"
+        android:layout_width="0dp"
+        android:layout_height="175dp"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp"
+        app:layout_constraintTop_toBottomOf="@id/manageProductCard"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/manageComplaintsCard"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintVertical_bias="0">
+
+        <RelativeLayout
+            android:id="@+id/manage_notification"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/lavender">
+
+            <ImageView
+                android:id="@+id/notificationsImage"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="31dp"
+                android:layout_marginEnd="58dp"
+                android:src="@drawable/managenotification" />
+
+            <TextView
+                android:id="@+id/manageNotificationsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/notificationsImage"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Manage Notifications"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+
+            android:id="@+id/orders"
+            android:background="@color/pink"
+            android:icon="@drawable/producticon"
+            android:title="My Products">
+
+        </item>
+        <item
+
+            android:id="@+id/nav_Favroites"
+            android:checked="true"
+            android:icon="@drawable/favorite"
+            android:title="Favorite">
+
+        </item>
+
+        <item
+
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/user"
+            android:title="Profile">
+
+        </item>
+        <item
+
+            android:id="@+id/nav_note"
+            android:icon="@drawable/bell"
+            android:title="Notification">
+
+        </item>
+
+        <item
+
+            android:id="@+id/bids"
+            android:icon="@drawable/bidicon"
+            android:title="My Biddings">
+
+        </item>
+
+        <item
+
+            android:id="@+id/winBiddings"
+            android:icon="@drawable/bidicon"
+            android:title="My Win Biddings">
+
+        </item>
+
+        <item
+
+            android:id="@+id/complains"
+            android:icon="@drawable/complains"
+            android:title="Complains">
+
+        </item>
+        <item
+
+            android:id="@+id/logout"
+            android:icon="@drawable/logout"
+            android:title="Logout">
+
+        </item>
+    </group>
+
+</menu>
